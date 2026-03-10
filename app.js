@@ -1,1 +1,2 @@
-console.log("Hello NodeJS");
+console.log("Hello NodeJS from WebStorm!");
+console.log("Hello Second version");
